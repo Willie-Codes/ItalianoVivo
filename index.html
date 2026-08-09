@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Italiano Vivo — Live in Italian</title>
+<meta name="description" content="An Italian immersion app built around real-life communication, family, travel, and culture." />
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/components.css" />
+<link rel="stylesheet" href="css/screens.css" />
+</head>
+<body>
+  <div id="skip-link"><a href="#main">Skip to content</a></div>
+  <div id="app" role="application" aria-label="Italiano Vivo"></div>
+
+  <!-- Content data -->
+  <script src="js/data/vocab.js"></script>
+  <script src="js/data/grammar.js"></script>
+  <script src="js/data/conjugations.js"></script>
+  <script src="js/data/culture.js"></script>
+  <script src="js/data/regions.js"></script>
+  <script src="js/data/skills.js"></script>
+  <script src="js/data/exercises.js"></script>
+  <script src="js/data/lessons.js"></script>
+  <script src="js/data/units.js"></script>
+  <script src="js/data/story.js"></script>
+  <script src="js/data/scenarios.js"></script>
+  <script src="js/data/travel.js"></script>
+  <script src="js/data/conversation-survival.js"></script>
+  <script src="js/data/family.js"></script>
+
+  <!-- Engine -->
+  <script src="js/engine/storage.js"></script>
+  <script src="js/engine/srs.js"></script>
+  <script src="js/engine/progress.js"></script>
+  <script src="js/engine/audio.js"></script>
+  <script src="js/engine/exercise-engine.js"></script>
+  <script src="js/engine/router.js"></script>
+  <script src="js/engine/ui-helpers.js"></script>
+
+  <!-- Cloud sync (Supabase) — optional layer. The app works fully offline
+       on localStorage alone; when signed in, it also syncs to Supabase so
+       progress follows the learner across devices. -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="js/engine/supabase-client.js"></script>
+  <script src="js/engine/auth.js"></script>
+  <script src="js/engine/cloud-sync.js"></script>
+
+  <!-- Screens -->
+  <script src="js/screens/auth-gate.js"></script>
+  <script src="js/screens/onboarding.js"></script>
+  <script src="js/screens/home.js"></script>
+  <script src="js/screens/lesson-player.js"></script>
+  <script src="js/screens/review.js"></script>
+  <script src="js/screens/scenario-player.js"></script>
+  <script src="js/screens/story-player.js"></script>
+  <script src="js/screens/stories-hub.js"></script>
+  <script src="js/screens/travel.js"></script>
+  <script src="js/screens/family.js"></script>
+  <script src="js/screens/survival.js"></script>
+  <script src="js/screens/culture.js"></script>
+  <script src="js/screens/my-italy.js"></script>
+  <script src="js/screens/pronunciation.js"></script>
+  <script src="js/screens/dictionary.js"></script>
+  <script src="js/screens/grammar-reference.js"></script>
+  <script src="js/screens/progress-screen.js"></script>
+  <script src="js/screens/units-overview.js"></script>
+  <script src="js/screens/settings.js"></script>
+
+  <!-- App shell -->
+  <script src="js/app.js"></script>
+</body>
+</html>

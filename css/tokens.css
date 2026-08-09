@@ -1,0 +1,91 @@
+/* Italiano Vivo — Design Tokens
+   Inspired by: terracotta rooftops, limoncello, Adriatic blue, aged paper,
+   hand-lettered travel journals, and Italian ceramic glazes.
+   Deliberately avoiding flag red/white/green clichés. */
+
+:root {
+  /* Color palette */
+  --color-paper: #FAF6EF;
+  --color-paper-dim: #F1EADC;
+  --color-ink: #2B2723;
+  --color-ink-soft: #5A544C;
+  --color-ink-faint: #8B8377;
+
+  --color-terracotta: #C1592B;
+  --color-terracotta-dark: #9A431E;
+  --color-terracotta-tint: #F3DFCF;
+
+  --color-adriatic: #2E5C6E;
+  --color-adriatic-dark: #1F4351;
+  --color-adriatic-tint: #DCE9EC;
+
+  --color-olive: #6E7B4B;
+  --color-olive-dark: #52603A;
+  --color-olive-tint: #E4E9D6;
+
+  --color-limoncello: #E8B923;
+  --color-limoncello-dark: #B8930F;
+  --color-limoncello-tint: #FAF0CD;
+
+  --color-fig: #6B3A4F;
+  --color-fig-tint: #EBDCE1;
+
+  --color-success: #4C7A4A;
+  --color-error: #B0402F;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-hand: "Bradley Hand", "Segoe Print", cursive;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 3rem;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  /* Radii + shadow */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+  --shadow-card: 0 1px 2px rgba(43,39,35,0.06), 0 6px 20px rgba(43,39,35,0.08);
+  --shadow-raised: 0 2px 6px rgba(43,39,35,0.10), 0 12px 32px rgba(43,39,35,0.14);
+
+  --transition-fast: 120ms ease;
+  --transition-base: 220ms cubic-bezier(.2,.8,.2,1);
+
+  --max-width: 720px;
+}
+
+/* Reduced motion respected globally */
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+/* User-adjustable text scale (applied to <html> via JS) */
+html[data-text-scale="lg"] { font-size: 112%; }
+html[data-text-scale="xl"] { font-size: 128%; }
+
+/* High-contrast mode */
+html[data-contrast="high"] {
+  --color-paper: #FFFFFF;
+  --color-ink: #000000;
+  --color-ink-soft: #111111;
+  --color-terracotta: #A63E12;
+  --color-adriatic: #12384A;
+}
